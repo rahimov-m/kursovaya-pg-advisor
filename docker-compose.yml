@@ -6,9 +6,9 @@ services:
     environment:
       POSTGRES_DB: shop
       POSTGRES_USER: postgres
-      POSTGRES_PASSWORD: postgres
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
     ports:
-      - "5433:5432"
+     - "127.0.0.1:5433:5432"
     command: >
       postgres
       -c shared_preload_libraries=pg_stat_statements,auto_explain

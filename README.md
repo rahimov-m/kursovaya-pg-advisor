@@ -44,7 +44,7 @@ work_mem не помог: при большем объёме памяти Postgr
     .venv\Scripts\activate
     pip install "psycopg[binary]" streamlit
 
-В базе shop (localhost:5433, postgres/postgres) выполнить по порядку
+ Скопировать .env.example в .env и задать свой пароль. В базе shop (localhost:5433, пользователь postgres) выполнить по порядку
 `sql/1_shop.sql`, `sql/2_data.sql`, `sql/3_profiler.sql`. Потом:
 
     python workload.py

@@ -1,7 +1,7 @@
 import random
 import psycopg
 
-DB = "postgresql://postgres:postgres@localhost:5433/shop"
+from db_config import DB
 
 conn = psycopg.connect(DB, autocommit=True)
 

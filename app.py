@@ -4,7 +4,7 @@ import sys
 import psycopg
 import streamlit as st
 
-DB = "postgresql://postgres:postgres@localhost:5433/shop"
+from db_config import DB
 
 
 def query(sql):

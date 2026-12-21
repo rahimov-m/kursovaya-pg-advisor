@@ -2,7 +2,7 @@ import json
 import re
 import psycopg
 
-DB = "postgresql://postgres:postgres@localhost:5433/shop"
+from db_config import DB
 
 
 # 1. снимок статистики из pg_stat_statements

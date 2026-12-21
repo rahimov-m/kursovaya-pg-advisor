@@ -4,7 +4,7 @@ import sys
 import time
 import psycopg
 
-DB = "postgresql://postgres:postgres@localhost:5433/shop"
+from db_config import DB
 
 label = sys.argv[1]  # before или after
 fixed = label == "after"
